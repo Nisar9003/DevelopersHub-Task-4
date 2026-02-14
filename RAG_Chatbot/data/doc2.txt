@@ -1,0 +1,35 @@
+Computed Tomography (CT) scan is a medical imaging method that uses X-rays 
+to create detailed images of structures inside the body.
+
+CT scans are faster than MRI and are widely used in emergency cases.
+They are commonly used to detect fractures, internal bleeding, 
+lung infections, and cancers.
+
+Unlike MRI, CT scans use ionizing radiation. 
+They are particularly effective in imaging bones and detecting acute trauma.
+
+CT TECHNICAL DETAILS:
+
+Scanning Technology: Helical (spiral) CT scans rotate around the patient continuously, 
+allowing 3D reconstruction and faster scanning times.
+
+Radiation Dose: A typical CT chest delivers 7 mSv, compared to 0.1 mSv from chest X-ray.
+Reduced dose protocols available for pediatric and follow-up studies.
+
+CT CONTRAST AGENTS:
+- Iodinated contrast: Used for vascular and organ imaging
+- Oral barium: Used for GI tract visualization
+- Risks: Allergic reactions, contrast-induced nephropathy in patients with renal impairment
+
+CLINICAL APPLICATIONS:
+- Head/Brain: Acute stroke, traumatic brain injury, hemorrhage, tumor detection
+- Chest: Lung nodules, pneumonia, pulmonary embolism, cardiac imaging
+- Abdomen/Pelvis: Appendicitis, diverticulitis, renal stones, liver cirrhosis
+- Bone: Fracture detection, especially complex fractures
+- Emergency: Polytrauma, multiple injury assessment
+
+CT ADVANTAGES OVER MRI:
+- Faster acquisition (seconds vs. 30+ minutes)
+- Better for acute bone imaging
+- Can be used with metallic implants
+- More readily available in emergency departments

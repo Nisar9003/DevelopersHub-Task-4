@@ -1,0 +1,75 @@
+Medical Imaging Modalities - Advanced Techniques
+
+ULTRASOUND (US) IMAGING:
+
+Ultrasound uses high-frequency sound waves (transducers) to create real-time images.
+It produces no radiation, making it safe for pregnant patients and pediatric imaging.
+
+Key characteristics:
+- Real-time imaging capability
+- No ionizing radiation
+- Portable and quick
+- Operator-dependent
+
+Clinical applications:
+- Obstetrics: Fetal assessment, dating, anomaly screening
+- Cardiac: Echocardiography for valve disease, heart function, congenital heart disease
+- Abdominal: Liver cirrhosis, gallstones, kidney disease, pancreatic pathology
+- Vascular: Doppler assessment of blood flow, carotid artery disease, deep vein thrombosis
+- Musculoskeletal: Tendon tears, bursitis, joint effusions, nerve compression
+- Breast: Cyst vs. solid lesion differentiation, guided biopsy
+
+Advantages: Real-time imaging, no radiation, cost-effective, accessible
+Limitations: Limited by bone/air, operator-dependent, cannot image dense structures
+
+POSITRON EMISSION TOMOGRAPHY (PET):
+
+PET is a functional imaging technique using radioactive tracers to measure metabolic activity.
+Commonly uses F-18 FDG (fluorodeoxyglucose) to detect areas of high glucose metabolism.
+
+Clinical applications:
+- Oncology: Cancer detection, staging, restaging, treatment response monitoring
+- Neurology: Dementia evaluation, epilepsy focus localization
+- Cardiology: Viability assessment post-myocardial infarction
+- Infection: Fever of unknown origin, osteomyelitis detection
+
+PET-CT fusion provides anatomic and functional information simultaneously.
+Sensitivity and specificity vary by tracer and clinical indication.
+
+NUCLEAR MEDICINE:
+
+Nuclear medicine uses radioisotopes to assess organ function and pathology.
+
+Common studies:
+- Bone scan: Detection of metastases, stress fractures, infection
+- Thyroid imaging: Assessment of thyroid nodules, hyperthyroidism
+- Cardiac perfusion: Stress testing, viability assessment
+- Renal imaging: Function assessment, obstruction detection
+
+FLUOROSCOPY:
+
+Real-time X-ray imaging used for dynamic assessment and guidance.
+Applications: GI studies, myelography, joint injections, interventional procedures, chest fluoroscopy.
+Carries radiation risk, shielding and ALARA (As Low As Reasonably Achievable) principles are important.
+
+IMAGING SELECTION GUIDELINES:
+
+First-line imaging by clinical scenario:
+- Chest pain: Chest X-ray, followed by CT (PE protocol) if needed
+- Acute abdomen: CT abdomen/pelvis (unless pregnant)
+- Acute stroke: Non-contrast CT head (rule out hemorrhage), then MRI for ischemic stroke assessment
+- Knee pain: MRI (best soft tissue contrast)
+- Bone fracture: Plain radiographs (X-ray)
+- Liver lesion: Ultrasound or CT, confirm with MRI if needed
+- Acute trauma: FAST exam (ultrasound), then CT if unstable findings
+
+RADIATION DOSE CONSIDERATIONS:
+
+Effective doses (millisieverts):
+- Chest X-ray: 0.1 mSv
+- Abdominal X-ray: 0.7 mSv
+- CT chest: 7 mSv
+- CT abdomen/pelvis: 8-10 mSv
+- Annual background radiation: 2-3 mSv
+
+Justification and optimization are essential principles in medical imaging practice.

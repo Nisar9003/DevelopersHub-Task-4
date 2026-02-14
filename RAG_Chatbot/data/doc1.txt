@@ -1,0 +1,35 @@
+Magnetic Resonance Imaging (MRI) is a medical imaging technique used in radiology 
+to form pictures of the anatomy and physiological processes of the body. 
+
+MRI scanners use strong magnetic fields and radio waves to generate images of organs 
+in the body. It is commonly used for imaging the brain, spine, joints, and soft tissues.
+
+MRI does not use ionizing radiation, making it safer compared to CT scans in many cases.
+It is especially useful in detecting tumors, brain injuries, spinal cord disorders, 
+and ligament damage.
+
+MRI TECHNICAL DETAILS:
+
+Magnetic Field Strength: Modern clinical MRI systems typically operate at 1.5 Tesla (T) or 3.0 T. 
+Higher field strengths (3T) provide better signal-to-noise ratio and faster imaging.
+
+MRI CONTRAINDICATIONS:
+- Ferromagnetic implants (pacemakers, metal implants)
+- Metallic objects (bullets, metal shrapnel)
+- Severe claustrophobia
+- Uncontrolled diabetes
+- Severe renal impairment (for gadolinium contrast)
+
+MRI PULSE SEQUENCES:
+- T1-weighted: Shows anatomy clearly, gray matter appears gray, white matter appears lighter
+- T2-weighted: Highlights fluid (appears bright), useful for detecting pathology
+- FLAIR (Fluid-Attenuated Inversion Recovery): Suppresses CSF signal, useful for brain lesions
+- DWI (Diffusion-Weighted Imaging): Detects restricted water diffusion, useful in acute stroke
+- PWI (Perfusion-Weighted Imaging): Shows blood flow, useful in ischemic stroke assessment
+
+CLINICAL APPLICATIONS:
+- Brain: Stroke, tumors, dementia, multiple sclerosis, traumatic brain injury
+- Spine: Herniated discs, spinal cord compression, myelopathy
+- Joints: Ligament tears, meniscal injuries, cartilage damage
+- Abdomen: Liver lesions, pancreatic tumors, kidney abnormalities
+- Breast: Cancer screening and detection, breast density assessment
